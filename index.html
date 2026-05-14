@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bank | Valyuta dəyişdir</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a class="logo" href="#">bank <span class="logo-icon">A</span></a>
+      <nav class="nav-links">
+        <a href="#">BANK</a>
+        <a href="#">BİZNES</a>
+        <a href="#">FƏRDİ</a>
+        <a href="#">KART</a>
+        <a href="#">ONLİNE</a>
+        <a href="#">MÜRACİƏT</a>
+        <a href="#">HAQQIMIZDA</a>
+      </nav>
+      <button class="login-btn">LOGİN</button>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <h1 class="page-title">Valyuta dəyişdir</h1>
+
+    <div class="converter-grid">
+
+      <div class="panel">
+        <label class="panel-label">Daxil et/Dəyiş</label>
+        <div class="currency-tabs" id="leftTabs">
+          <button class="tab active" data-currency="RUB">RUB</button>
+          <button class="tab" data-currency="USD">USD</button>
+          <button class="tab" data-currency="EUR">EUR</button>
+          <button class="tab" data-currency="GBP">GBP</button>
+        </div>
+        <div class="input-box">
+          <input type="text" id="leftInput" class="amount-input" value="1" maxlength="10" />
+          <div class="rate-hint" id="leftHint"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <label class="panel-label">Daxil et/Dəyiş</label>
+        <div class="currency-tabs" id="rightTabs">
+          <button class="tab" data-currency="RUB">RUB</button>
+          <button class="tab active" data-currency="USD">USD</button>
+          <button class="tab" data-currency="EUR">EUR</button>
+          <button class="tab" data-currency="GBP">GBP</button>
+        </div>
+        <div class="input-box">
+          <input type="text" id="rightInput" class="amount-input" />
+          <div class="rate-hint" id="rightHint"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <label class="panel-label">Hansı bank?</label>
+        <div class="currency-tabs" id="bankTabs">
+          <button class="tab" data-bank="ABC">ABC</button>
+          <button class="tab active" data-bank="NEW">NEW</button>
+          <button class="tab" data-bank="AME">AME</button>
+          <button class="tab" data-bank="RED">RED</button>
+        </div>
+        <div class="bank-rates">
+          <div class="rate-card">
+            <div class="rate-label">BUY</div>
+            <div class="rate-value" id="buyRate">—</div>
+          </div>
+          <div class="rate-card">
+            <div class="rate-label">SELL</div>
+            <div class="rate-value" id="sellRate">—</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="error-msg" id="errorMsg" style="display:none">
+    </div>
+    <div class="error-msg" id="validationMsg" style="display:none">
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
